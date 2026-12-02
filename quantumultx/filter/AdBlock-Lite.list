@@ -1,14 +1,14 @@
 # NAME: AdBlock-Lite
 # AUTHOR: QuantumultX-CN
 # REPO: https://github.com/hwind2021/QuantumultX-AdBlock-CN
-# UPDATED: 2026-12-01 17:19:51 (UTC+8)
+# UPDATED: 2026-12-03 00:00:13 (UTC+8)
 # POLICY: REJECT
-# HOST: 8618
-# HOST-SUFFIX: 13618
+# HOST: 8612
+# HOST-SUFFIX: 13611
 # HOST-KEYWORD: 56
 # IP-CIDR: 222
 # IP6-CIDR: 4
-# TOTAL: 22518
+# TOTAL: 22505
 # DESC: 日常推荐：开屏专项 + 双源共识广告域名 + HTTPDNS 拦截，体量与效果平衡
 
 HOST-SUFFIX,000dn.com,REJECT
@@ -137,7 +137,6 @@ HOST-SUFFIX,1495039.com,REJECT
 HOST-SUFFIX,152media.com,REJECT
 HOST-SUFFIX,158aq.com,REJECT
 HOST-SUFFIX,15gifts.com,REJECT
-HOST-SUFFIX,15tianqi.com,REJECT
 HOST-SUFFIX,163ren.com,REJECT
 HOST-SUFFIX,166br.com,REJECT
 HOST-SUFFIX,168.it168.com,REJECT
@@ -2821,7 +2820,6 @@ HOST-SUFFIX,blogtraffic.de,REJECT
 HOST-SUFFIX,blogtw.net,REJECT
 HOST-SUFFIX,blood23.cn,REJECT
 HOST-SUFFIX,blossoms.com,REJECT
-HOST-SUFFIX,blu5fdclr.com,REJECT
 HOST-SUFFIX,bluecava.com,REJECT
 HOST-SUFFIX,blueconic.net,REJECT
 HOST-SUFFIX,bluecounter.de,REJECT
@@ -3431,7 +3429,6 @@ HOST-SUFFIX,clickbooth.com,REJECT
 HOST-SUFFIX,clickboothlnk.com,REJECT
 HOST-SUFFIX,clickbrainiacs.com,REJECT
 HOST-SUFFIX,clickcash.com,REJECT
-HOST-SUFFIX,clickcdn.co,REJECT
 HOST-SUFFIX,clickcease.com,REJECT
 HOST-SUFFIX,clickcertain.com,REJECT
 HOST-SUFFIX,clickclick.net,REJECT
@@ -4521,6 +4518,7 @@ HOST-SUFFIX,dm1.zjydt.com,REJECT
 HOST-SUFFIX,dm50.jkyd.net,REJECT
 HOST-SUFFIX,dm50.yxlady.com,REJECT
 HOST-SUFFIX,dm7gsepi27zsx.cloudfront.net,REJECT
+HOST-SUFFIX,dma.15tianqi.com,REJECT
 HOST-SUFFIX,dmanalytics1.com,REJECT
 HOST-SUFFIX,dmapp.youku.com,REJECT
 HOST-SUFFIX,dmclick.cn,REJECT
@@ -7091,6 +7089,7 @@ HOST-SUFFIX,js2.vgetv1.xyz,REJECT
 HOST-SUFFIX,js4.eastmoney.com,REJECT
 HOST-SUFFIX,js50.yxlady.com,REJECT
 HOST-SUFFIX,js9318.bllzgqbyp.com,REJECT
+HOST-SUFFIX,jsa.15tianqi.com,REJECT
 HOST-SUFFIX,jsapi.html5.qq.com,REJECT
 HOST-SUFFIX,jsb.qianzhan.com,REJECT
 HOST-SUFFIX,jscdndel.com,REJECT
@@ -7282,7 +7281,6 @@ HOST-SUFFIX,kuaigao.rrsdl.com,REJECT
 HOST-SUFFIX,kuaikaiapp.com,REJECT
 HOST-SUFFIX,kuaikan.netmon.360safe.com,REJECT
 HOST-SUFFIX,kuaishang.cn,REJECT
-HOST-SUFFIX,kuaizitech.com,REJECT
 HOST-SUFFIX,kudifish.com,REJECT
 HOST-SUFFIX,kugo.cc,REJECT
 HOST-SUFFIX,kuguopush.com,REJECT
@@ -9977,7 +9975,6 @@ HOST-SUFFIX,pushmenews.com,REJECT
 HOST-SUFFIX,pushmobilenews.com,REJECT
 HOST-SUFFIX,pushnami.com,REJECT
 HOST-SUFFIX,pushnews.eu,REJECT
-HOST-SUFFIX,pushnews.org,REJECT
 HOST-SUFFIX,pushno.com,REJECT
 HOST-SUFFIX,pushnotifications.click,REJECT
 HOST-SUFFIX,pushowl.com,REJECT
@@ -10116,7 +10113,6 @@ HOST-SUFFIX,qtmojo.com,REJECT
 HOST-SUFFIX,quadran.eu,REJECT
 HOST-SUFFIX,quanbailing.com,REJECT
 HOST-SUFFIX,quancee.top,REJECT
-HOST-SUFFIX,quanta-wave.com,REJECT
 HOST-SUFFIX,quantumads.com,REJECT
 HOST-SUFFIX,quantummetric.com,REJECT
 HOST-SUFFIX,quantumws.net,REJECT
@@ -10606,6 +10602,7 @@ HOST-SUFFIX,saitef.cn,REJECT
 HOST-SUFFIX,sakura-traffic.com,REJECT
 HOST-SUFFIX,salary.xiao84.com,REJECT
 HOST-SUFFIX,salecycle.com,REJECT
+HOST-SUFFIX,sales-frontier.com,REJECT
 HOST-SUFFIX,sales-pop-dot-autoketing-production-sdk.appspot.com,REJECT
 HOST-SUFFIX,salesviewer.com,REJECT
 HOST-SUFFIX,salesviewer.org,REJECT
@@ -10785,7 +10782,6 @@ HOST-SUFFIX,seitentipp.com,REJECT
 HOST-SUFFIX,seitwert.de,REJECT
 HOST-SUFFIX,sekindo.com,REJECT
 HOST-SUFFIX,sekomums.lv,REJECT
-HOST-SUFFIX,sel-sel-fie.com,REJECT
 HOST-SUFFIX,selaris.com,REJECT
 HOST-SUFFIX,selectivesummer.com,REJECT
 HOST-SUFFIX,selectr.net,REJECT
@@ -11479,7 +11475,6 @@ HOST-SUFFIX,successfultogether.co.uk,REJECT
 HOST-SUFFIX,suedai.com,REJECT
 HOST-SUFFIX,sumo.com,REJECT
 HOST-SUFFIX,sumome.com,REJECT
-HOST-SUFFIX,sums.suning.com,REJECT
 HOST-SUFFIX,sunderport.com.cn,REJECT
 HOST-SUFFIX,sundxs.com,REJECT
 HOST-SUFFIX,sunios.de,REJECT
@@ -11717,7 +11712,6 @@ HOST-SUFFIX,tedioustooth.com,REJECT
 HOST-SUFFIX,teensexgfs.com,REJECT
 HOST-SUFFIX,teinfo.wps.cn,REJECT
 HOST-SUFFIX,tejia.gaibang.fun,REJECT
-HOST-SUFFIX,tel-tel-fie.com,REJECT
 HOST-SUFFIX,telecommand.telemetry.microsoft.com.nsatc.net,REJECT
 HOST-SUFFIX,telemetric.dk,REJECT
 HOST-SUFFIX,telemetry.appex.bing.net,REJECT
@@ -11726,7 +11720,6 @@ HOST-SUFFIX,telemetry.urs.microsoft.com,REJECT
 HOST-SUFFIX,telize.com,REJECT
 HOST-SUFFIX,teljari.is,REJECT
 HOST-SUFFIX,tellapart.com,REJECT
-HOST-SUFFIX,telllwrite.com,REJECT
 HOST-SUFFIX,temai.snssdk.com,REJECT
 HOST-SUFFIX,temai.taobao.com,REJECT
 HOST-SUFFIX,temp.163.com,REJECT
@@ -13683,7 +13676,6 @@ HOST,13yg.cn,REJECT
 HOST,152media.com,REJECT
 HOST,158aq.com,REJECT
 HOST,15gifts.com,REJECT
-HOST,15tianqi.com,REJECT
 HOST,166br.com,REJECT
 HOST,1717gs.com,REJECT
 HOST,1797wan.com,REJECT
@@ -15162,7 +15154,6 @@ HOST,blogtraffic.de,REJECT
 HOST,blogtw.net,REJECT
 HOST,blood23.cn,REJECT
 HOST,blossoms.com,REJECT
-HOST,blu5fdclr.com,REJECT
 HOST,bluecava.com,REJECT
 HOST,blueconic.net,REJECT
 HOST,bluecounter.de,REJECT
@@ -16283,6 +16274,7 @@ HOST,dm1.3199.cn,REJECT
 HOST,dm1.3328.cn,REJECT
 HOST,dm1.yongkao.com,REJECT
 HOST,dm7gsepi27zsx.cloudfront.net,REJECT
+HOST,dma.15tianqi.com,REJECT
 HOST,dmanalytics1.com,REJECT
 HOST,dmclick.cn,REJECT
 HOST,dmdi.pl,REJECT
@@ -17904,6 +17896,7 @@ HOST,js.static.tebaidu.cn,REJECT
 HOST,js.yulzm.com,REJECT
 HOST,js2.vgetv.xyz,REJECT
 HOST,js2.vgetv1.xyz,REJECT
+HOST,jsa.15tianqi.com,REJECT
 HOST,jsapi.html5.qq.com,REJECT
 HOST,jscdndel.com,REJECT
 HOST,jscoinminer.com,REJECT
@@ -18029,7 +18022,6 @@ HOST,ksyrium0014.com,REJECT
 HOST,kuaica.info,REJECT
 HOST,kuaidifeng.cn,REJECT
 HOST,kuaishang.cn,REJECT
-HOST,kuaizitech.com,REJECT
 HOST,kugo.cc,REJECT
 HOST,kuhou.com,REJECT
 HOST,kuk8.com,REJECT
@@ -19895,7 +19887,6 @@ HOST,pushmenews.com,REJECT
 HOST,pushmobilenews.com,REJECT
 HOST,pushnami.com,REJECT
 HOST,pushnews.eu,REJECT
-HOST,pushnews.org,REJECT
 HOST,pushno.com,REJECT
 HOST,pushnotifications.click,REJECT
 HOST,pushowl.com,REJECT
@@ -19978,7 +19969,6 @@ HOST,qstore.inner.api.sj.360.cn,REJECT
 HOST,quadran.eu,REJECT
 HOST,quanbailing.com,REJECT
 HOST,quancee.top,REJECT
-HOST,quanta-wave.com,REJECT
 HOST,quantumads.com,REJECT
 HOST,quantummetric.com,REJECT
 HOST,quantumws.net,REJECT
@@ -20305,6 +20295,7 @@ HOST,sail-personalize.com,REJECT
 HOST,sailif.com,REJECT
 HOST,sakura-traffic.com,REJECT
 HOST,salecycle.com,REJECT
+HOST,sales-frontier.com,REJECT
 HOST,sales-pop-dot-autoketing-production-sdk.appspot.com,REJECT
 HOST,salesviewer.com,REJECT
 HOST,salesviewer.org,REJECT
@@ -20412,7 +20403,6 @@ HOST,seitentipp.com,REJECT
 HOST,seitwert.de,REJECT
 HOST,sekindo.com,REJECT
 HOST,sekomums.lv,REJECT
-HOST,sel-sel-fie.com,REJECT
 HOST,selaris.com,REJECT
 HOST,selectivesummer.com,REJECT
 HOST,selectr.net,REJECT
@@ -20905,7 +20895,6 @@ HOST,successfultogether.co.uk,REJECT
 HOST,suedai.com,REJECT
 HOST,sumo.com,REJECT
 HOST,sumome.com,REJECT
-HOST,sums.suning.com,REJECT
 HOST,sunderport.com.cn,REJECT
 HOST,sundxs.com,REJECT
 HOST,sunios.de,REJECT
@@ -21065,11 +21054,9 @@ HOST,tedioustooth.com,REJECT
 HOST,teensexgfs.com,REJECT
 HOST,teinfo.wps.cn,REJECT
 HOST,tejia.gaibang.fun,REJECT
-HOST,tel-tel-fie.com,REJECT
 HOST,telemetric.dk,REJECT
 HOST,telize.com,REJECT
 HOST,teljari.is,REJECT
-HOST,telllwrite.com,REJECT
 HOST,template.liusha.info,REJECT
 HOST,tendertest.com,REJECT
 HOST,tenmax.io,REJECT
