@@ -1,14 +1,14 @@
 # NAME: AdBlock-Lite
 # AUTHOR: QuantumultX-CN
 # REPO: https://github.com/hwind2021/QuantumultX-AdBlock-CN
-# UPDATED: 2026-12-07 09:48:16 (UTC+8)
+# UPDATED: 2026-12-08 14:42:16 (UTC+8)
 # POLICY: REJECT
-# HOST: 8612
-# HOST-SUFFIX: 13611
+# HOST: 8609
+# HOST-SUFFIX: 13609
 # HOST-KEYWORD: 56
 # IP-CIDR: 222
 # IP6-CIDR: 4
-# TOTAL: 22505
+# TOTAL: 22500
 # DESC: 日常推荐：开屏专项 + 双源共识广告域名 + HTTPDNS 拦截，体量与效果平衡
 
 HOST-SUFFIX,000dn.com,REJECT
@@ -55,6 +55,7 @@ HOST-SUFFIX,1.11467.com,REJECT
 HOST-SUFFIX,1.51sxue.cn,REJECT
 HOST-SUFFIX,1.5646.cn,REJECT
 HOST-SUFFIX,1.66law.cn,REJECT
+HOST-SUFFIX,1.aili.com,REJECT
 HOST-SUFFIX,1.arpun.com,REJECT
 HOST-SUFFIX,1.bh5.com.cn,REJECT
 HOST-SUFFIX,1.chcx.cn,REJECT
@@ -179,6 +180,7 @@ HOST-SUFFIX,1web.me,REJECT
 HOST-SUFFIX,1worldonline.com,REJECT
 HOST-SUFFIX,1x3x.com,REJECT
 HOST-SUFFIX,2.1010pic.com,REJECT
+HOST-SUFFIX,2.aili.com,REJECT
 HOST-SUFFIX,2.arpun.com,REJECT
 HOST-SUFFIX,2.haoxue360.com,REJECT
 HOST-SUFFIX,2.letvlive.com,REJECT
@@ -547,6 +549,7 @@ HOST-SUFFIX,92x.tumblr.com,REJECT
 HOST-SUFFIX,930.dragonparking.com,REJECT
 HOST-SUFFIX,93ta.cn,REJECT
 HOST-SUFFIX,93vitui.com,REJECT
+HOST-SUFFIX,94ab.com,REJECT
 HOST-SUFFIX,94lm.com,REJECT
 HOST-SUFFIX,9519.net,REJECT
 HOST-SUFFIX,95558000.com,REJECT
@@ -1858,7 +1861,6 @@ HOST-SUFFIX,aider-res.meizu.com,REJECT
 HOST-SUFFIX,aihaoduo.cn,REJECT
 HOST-SUFFIX,aiia.xin,REJECT
 HOST-SUFFIX,aiks.wang,REJECT
-HOST-SUFFIX,aili.com,REJECT
 HOST-SUFFIX,aim4media.com,REJECT
 HOST-SUFFIX,aima.shouhome.com,REJECT
 HOST-SUFFIX,aima.weathercn.com,REJECT
@@ -2982,7 +2984,6 @@ HOST-SUFFIX,burnbubble.com,REJECT
 HOST-SUFFIX,burstbeacon.com,REJECT
 HOST-SUFFIX,burstnet.com,REJECT
 HOST-SUFFIX,burt.io,REJECT
-HOST-SUFFIX,business.92wy.com,REJECT
 HOST-SUFFIX,businesscare.com,REJECT
 HOST-SUFFIX,businessclick.ch,REJECT
 HOST-SUFFIX,businessclick.com,REJECT
@@ -5322,7 +5323,6 @@ HOST-SUFFIX,fcm.baidu.com,REJECT
 HOST-SUFFIX,fcs.ovh,REJECT
 HOST-SUFFIX,fd.anzhi.com,REJECT
 HOST-SUFFIX,fd2.m.630book.la,REJECT
-HOST-SUFFIX,fdc.my0511.com,REJECT
 HOST-SUFFIX,fdkjt.cn,REJECT
 HOST-SUFFIX,fds.api.moji.com,REJECT
 HOST-SUFFIX,fe.lea.lycos.co.uk,REJECT
@@ -11114,7 +11114,6 @@ HOST-SUFFIX,softonic-analytics.net,REJECT
 HOST-SUFFIX,softonicads.com,REJECT
 HOST-SUFFIX,softpopads.com,REJECT
 HOST-SUFFIX,sohu.husenfood.com,REJECT
-HOST-SUFFIX,sojern.com,REJECT
 HOST-SUFFIX,soko.ai,REJECT
 HOST-SUFFIX,sokrati.com,REJECT
 HOST-SUFFIX,solocpm.com,REJECT
@@ -13425,7 +13424,6 @@ HOST-SUFFIX,yqjxzw.com,REJECT
 HOST-SUFFIX,yrxmr.com,REJECT
 HOST-SUFFIX,ys6ot.cn,REJECT
 HOST-SUFFIX,ysjwj.com,REJECT
-HOST-SUFFIX,ysm.ezprice.net,REJECT
 HOST-SUFFIX,ysont.cn,REJECT
 HOST-SUFFIX,yt-adp.nosdn.127.net,REJECT
 HOST-SUFFIX,yt-adp.ws.126.net,REJECT
@@ -13851,6 +13849,7 @@ HOST,9188car.com,REJECT
 HOST,91p20.space,REJECT
 HOST,92caijing.com,REJECT
 HOST,93ta.cn,REJECT
+HOST,94ab.com,REJECT
 HOST,964ka.cn,REJECT
 HOST,98hx.cn,REJECT
 HOST,999d.com,REJECT
@@ -14558,7 +14557,6 @@ HOST,aidaicn.com,REJECT
 HOST,aidata.io,REJECT
 HOST,aiia.xin,REJECT
 HOST,aiks.wang,REJECT
-HOST,aili.com,REJECT
 HOST,aim4media.com,REJECT
 HOST,aima.shouhome.com,REJECT
 HOST,aima.weathercn.com,REJECT
@@ -16821,7 +16819,6 @@ HOST,fc.webmasterpro.de,REJECT
 HOST,fcm.baidu.com,REJECT
 HOST,fcs.ovh,REJECT
 HOST,fd2.m.630book.la,REJECT
-HOST,fdc.my0511.com,REJECT
 HOST,fdkjt.cn,REJECT
 HOST,feathr.co,REJECT
 HOST,feature.fm,REJECT
@@ -20650,7 +20647,6 @@ HOST,softonic-analytics.net,REJECT
 HOST,softonicads.com,REJECT
 HOST,softpopads.com,REJECT
 HOST,sohu.husenfood.com,REJECT
-HOST,sojern.com,REJECT
 HOST,soko.ai,REJECT
 HOST,sokrati.com,REJECT
 HOST,solocpm.com,REJECT
@@ -22119,7 +22115,6 @@ HOST,yousuode.cn,REJECT
 HOST,youyijia021.com,REJECT
 HOST,yp.shuhuangge.org,REJECT
 HOST,yppw666.cn,REJECT
-HOST,ysm.ezprice.net,REJECT
 HOST,ysont.cn,REJECT
 HOST,yt-adv.bn.netease.com,REJECT
 HOST,ytelc.com,REJECT
