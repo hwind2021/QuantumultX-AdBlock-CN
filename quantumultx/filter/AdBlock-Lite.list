@@ -1,14 +1,14 @@
 # NAME: AdBlock-Lite
 # AUTHOR: QuantumultX-CN
 # REPO: https://github.com/hwind2021/QuantumultX-AdBlock-CN
-# UPDATED: 2026-12-13 16:26:29 (UTC+8)
+# UPDATED: 2026-12-14 16:57:03 (UTC+8)
 # POLICY: REJECT
-# HOST: 8607
-# HOST-SUFFIX: 13607
+# HOST: 8590
+# HOST-SUFFIX: 13589
 # HOST-KEYWORD: 56
 # IP-CIDR: 222
 # IP6-CIDR: 4
-# TOTAL: 22496
+# TOTAL: 22461
 # DESC: 日常推荐：开屏专项 + 双源共识广告域名 + HTTPDNS 拦截，体量与效果平衡
 
 HOST-SUFFIX,000dn.com,REJECT
@@ -1604,7 +1604,6 @@ HOST-SUFFIX,adtrix.com,REJECT
 HOST-SUFFIX,adtrk.me,REJECT
 HOST-SUFFIX,adtrue.com,REJECT
 HOST-SUFFIX,adui.tg.meitu.com,REJECT
-HOST-SUFFIX,adult.xyz,REJECT
 HOST-SUFFIX,adult3dcomics.com,REJECT
 HOST-SUFFIX,adultadvertising.net,REJECT
 HOST-SUFFIX,adultadworld.com,REJECT
@@ -2379,7 +2378,6 @@ HOST-SUFFIX,azjmp.com,REJECT
 HOST-SUFFIX,aznapoz.info,REJECT
 HOST-SUFFIX,azointel.com,REJECT
 HOST-SUFFIX,azoogleads.com,REJECT
-HOST-SUFFIX,b-m.xyz,REJECT
 HOST-SUFFIX,b.16vcd.com,REJECT
 HOST-SUFFIX,b.53yao.com,REJECT
 HOST-SUFFIX,b.77shw.com,REJECT
@@ -5349,7 +5347,6 @@ HOST-SUFFIX,ferank.fr,REJECT
 HOST-SUFFIX,fermolo.info,REJECT
 HOST-SUFFIX,fernomius.com,REJECT
 HOST-SUFFIX,fessoovy.com,REJECT
-HOST-SUFFIX,festaporno.com,REJECT
 HOST-SUFFIX,ff.meikanguo.com,REJECT
 HOST-SUFFIX,ff.xue63.com,REJECT
 HOST-SUFFIX,ff123.hao0202.com,REJECT
@@ -5514,7 +5511,6 @@ HOST-SUFFIX,fresh8.co,REJECT
 HOST-SUFFIX,freshcounter.com,REJECT
 HOST-SUFFIX,freshmarketer.com,REJECT
 HOST-SUFFIX,freshplum.com,REJECT
-HOST-SUFFIX,frestacero.com,REJECT
 HOST-SUFFIX,friendbuy.com,REJECT
 HOST-SUFFIX,friendlyduck.com,REJECT
 HOST-SUFFIX,frivol-ads.com,REJECT
@@ -5778,7 +5774,6 @@ HOST-SUFFIX,ggmm777.com,REJECT
 HOST-SUFFIX,ggr.yxdown.com,REJECT
 HOST-SUFFIX,ggs.myzaker.com,REJECT
 HOST-SUFFIX,ggsafe.com,REJECT
-HOST-SUFFIX,ggsfq.com,REJECT
 HOST-SUFFIX,ggtp-1255424916.cos.ap-chengdu.myqcloud.com,REJECT
 HOST-SUFFIX,ggv.cmvideo.cn,REJECT
 HOST-SUFFIX,ggw.gusuwang.com,REJECT
@@ -6143,7 +6138,6 @@ HOST-SUFFIX,highmetrics.com,REJECT
 HOST-SUFFIX,hihufu.cn,REJECT
 HOST-SUFFIX,hiido.com,REJECT
 HOST-SUFFIX,hijack.baidu.com,REJECT
-HOST-SUFFIX,hikvar.ru,REJECT
 HOST-SUFFIX,hilariouszinc.com,REJECT
 HOST-SUFFIX,hilltopads.net,REJECT
 HOST-SUFFIX,himandy.com,REJECT
@@ -8380,7 +8374,6 @@ HOST-SUFFIX,mifun.mobi,REJECT
 HOST-SUFFIX,migcreport.g.mi.com,REJECT
 HOST-SUFFIX,miidi.net,REJECT
 HOST-SUFFIX,mijifen.com,REJECT
-HOST-SUFFIX,mileporn.com,REJECT
 HOST-SUFFIX,milk.yesky.com.cn,REJECT
 HOST-SUFFIX,millennialmedia.com,REJECT
 HOST-SUFFIX,millwardbrownacsr.com,REJECT
@@ -8874,7 +8867,6 @@ HOST-SUFFIX,neudesicmediagroup.com,REJECT
 HOST-SUFFIX,new.taobc.com,REJECT
 HOST-SUFFIX,new.yokaunion.com,REJECT
 HOST-SUFFIX,newads.bangbros.com,REJECT
-HOST-SUFFIX,newagerevenue.com,REJECT
 HOST-SUFFIX,newdosug.eu,REJECT
 HOST-SUFFIX,newjulads.com,REJECT
 HOST-SUFFIX,newmayads.com,REJECT
@@ -9679,7 +9671,6 @@ HOST-SUFFIX,policy.jd.com,REJECT
 HOST-SUFFIX,policy.video.iqiyi.com,REJECT
 HOST-SUFFIX,polluxnetwork.com,REJECT
 HOST-SUFFIX,polyad.net,REJECT
-HOST-SUFFIX,polydarth.com,REJECT
 HOST-SUFFIX,polymorphicads.jp,REJECT
 HOST-SUFFIX,pop.code.poyang.cn,REJECT
 HOST-SUFFIX,pop.sjk.ijinshan.com,REJECT
@@ -9712,11 +9703,9 @@ HOST-SUFFIX,pornattitude.com,REJECT
 HOST-SUFFIX,pornconversions.com,REJECT
 HOST-SUFFIX,porndroids.com,REJECT
 HOST-SUFFIX,pornearn.com,REJECT
-HOST-SUFFIX,pornglee.com,REJECT
 HOST-SUFFIX,porngraph.com,REJECT
 HOST-SUFFIX,porngray.com,REJECT
 HOST-SUFFIX,pornkings.com,REJECT
-HOST-SUFFIX,pornleep.com,REJECT
 HOST-SUFFIX,porntrack.com,REJECT
 HOST-SUFFIX,porojo.net,REJECT
 HOST-SUFFIX,portfold.com,REJECT
@@ -9986,7 +9975,6 @@ HOST-SUFFIX,pushvip.ru,REJECT
 HOST-SUFFIX,pushwhy.com,REJECT
 HOST-SUFFIX,pushwoosh.com,REJECT
 HOST-SUFFIX,pussl3.com,REJECT
-HOST-SUFFIX,pussl48.com,REJECT
 HOST-SUFFIX,pussy-pics.net,REJECT
 HOST-SUFFIX,pussyeatingclub.com,REJECT
 HOST-SUFFIX,putrr16.com,REJECT
@@ -11171,7 +11159,6 @@ HOST-SUFFIX,splyt.com,REJECT
 HOST-SUFFIX,spn-twr-14.com,REJECT
 HOST-SUFFIX,spongecell.com,REJECT
 HOST-SUFFIX,sponsorcounter.de,REJECT
-HOST-SUFFIX,sponsored.com,REJECT
 HOST-SUFFIX,sponsorpay.com,REJECT
 HOST-SUFFIX,sportradarserving.com,REJECT
 HOST-SUFFIX,spotscenered.info,REJECT
@@ -11739,7 +11726,6 @@ HOST-SUFFIX,terratraf.com,REJECT
 HOST-SUFFIX,terren.cntv.cn,REJECT
 HOST-SUFFIX,test.ott.youku.com,REJECT
 HOST-SUFFIX,test.surepush.cn,REJECT
-HOST-SUFFIX,test1productions.com,REJECT
 HOST-SUFFIX,testfilter.com,REJECT
 HOST-SUFFIX,testin.cn,REJECT
 HOST-SUFFIX,testnet.nl,REJECT
@@ -11870,7 +11856,6 @@ HOST-SUFFIX,tns-sifo.se,REJECT
 HOST-SUFFIX,toblog.snssdk.com,REJECT
 HOST-SUFFIX,toboads.com,REJECT
 HOST-SUFFIX,toc.io,REJECT
-HOST-SUFFIX,todayapp.tv,REJECT
 HOST-SUFFIX,todayjiaxiang.cn,REJECT
 HOST-SUFFIX,tokenads.com,REJECT
 HOST-SUFFIX,tollfreeforwarding.com,REJECT
@@ -12865,13 +12850,11 @@ HOST-SUFFIX,weixin.renrenying.com,REJECT
 HOST-SUFFIX,weixingshexiangji.net,REJECT
 HOST-SUFFIX,weizjzg.com,REJECT
 HOST-SUFFIX,wejibk.com.cn,REJECT
-HOST-SUFFIX,wel-wel-fie.com,REJECT
 HOST-SUFFIX,weld.iefsf.com,REJECT
 HOST-SUFFIX,weld.uunice.com,REJECT
 HOST-SUFFIX,weld830.uunice.com,REJECT
 HOST-SUFFIX,weldc1.021ye.com,REJECT
 HOST-SUFFIX,wellhello.com,REJECT
-HOST-SUFFIX,welllwrite.com,REJECT
 HOST-SUFFIX,welt-der-links.de,REJECT
 HOST-SUFFIX,weownthetraffic.com,REJECT
 HOST-SUFFIX,wep016.top,REJECT
@@ -13089,7 +13072,6 @@ HOST-SUFFIX,x8ad.com,REJECT
 HOST-SUFFIX,xad.com,REJECT
 HOST-SUFFIX,xadcentral.com,REJECT
 HOST-SUFFIX,xavingtsun.com,REJECT
-HOST-SUFFIX,xaxoro.com,REJECT
 HOST-SUFFIX,xbtw.com,REJECT
 HOST-SUFFIX,xbzzzx.com,REJECT
 HOST-SUFFIX,xc.08an.com,REJECT
@@ -14377,7 +14359,6 @@ HOST,adtriba.com,REJECT
 HOST,adtrieval.com,REJECT
 HOST,adtrix.com,REJECT
 HOST,adtrue.com,REJECT
-HOST,adult.xyz,REJECT
 HOST,adult3dcomics.com,REJECT
 HOST,adultadworld.com,REJECT
 HOST,adultblogtoplist.com,REJECT
@@ -14882,7 +14863,6 @@ HOST,azjmp.com,REJECT
 HOST,aznapoz.info,REJECT
 HOST,azointel.com,REJECT
 HOST,azoogleads.com,REJECT
-HOST,b-m.xyz,REJECT
 HOST,b.16vcd.com,REJECT
 HOST,b.77shw.com,REJECT
 HOST,b.a0trade.top,REJECT
@@ -16832,7 +16812,6 @@ HOST,ferank.fr,REJECT
 HOST,fermolo.info,REJECT
 HOST,fernomius.com,REJECT
 HOST,fessoovy.com,REJECT
-HOST,festaporno.com,REJECT
 HOST,ff.xue63.com,REJECT
 HOST,ff123.hao0202.com,REJECT
 HOST,fgp.i8l7tg.cn,REJECT
@@ -16965,7 +16944,6 @@ HOST,fresh8.co,REJECT
 HOST,freshcounter.com,REJECT
 HOST,freshmarketer.com,REJECT
 HOST,freshplum.com,REJECT
-HOST,frestacero.com,REJECT
 HOST,friendbuy.com,REJECT
 HOST,friendlyduck.com,REJECT
 HOST,frivol-ads.com,REJECT
@@ -17333,7 +17311,6 @@ HOST,higherengine.com,REJECT
 HOST,highmetrics.com,REJECT
 HOST,hiido.com,REJECT
 HOST,hijack.baidu.com,REJECT
-HOST,hikvar.ru,REJECT
 HOST,hilariouszinc.com,REJECT
 HOST,himediads.com,REJECT
 HOST,hioqbb99.biqugeso.com,REJECT
@@ -18787,7 +18764,6 @@ HOST,midas-i.com,REJECT
 HOST,midas-network.com,REJECT
 HOST,mieru-ca.com,REJECT
 HOST,mifun.mobi,REJECT
-HOST,mileporn.com,REJECT
 HOST,milotree.com,REJECT
 HOST,mindlytix.com,REJECT
 HOST,mindtake.com,REJECT
@@ -19128,7 +19104,6 @@ HOST,netzaehler.de,REJECT
 HOST,netzstat.ch,REJECT
 HOST,neudesicmediagroup.com,REJECT
 HOST,newads.bangbros.com,REJECT
-HOST,newagerevenue.com,REJECT
 HOST,newdosug.eu,REJECT
 HOST,newmayads.com,REJECT
 HOST,newnudecash.com,REJECT
@@ -19654,7 +19629,6 @@ HOST,polarmobile.com,REJECT
 HOST,pole.6rooms.com,REJECT
 HOST,polluxnetwork.com,REJECT
 HOST,polyad.net,REJECT
-HOST,polydarth.com,REJECT
 HOST,polymorphicads.jp,REJECT
 HOST,pop3.fuxids.com,REJECT
 HOST,pop800.com,REJECT
@@ -19679,11 +19653,9 @@ HOST,pornattitude.com,REJECT
 HOST,pornconversions.com,REJECT
 HOST,porndroids.com,REJECT
 HOST,pornearn.com,REJECT
-HOST,pornglee.com,REJECT
 HOST,porngraph.com,REJECT
 HOST,porngray.com,REJECT
 HOST,pornkings.com,REJECT
-HOST,pornleep.com,REJECT
 HOST,porntrack.com,REJECT
 HOST,porojo.net,REJECT
 HOST,portfold.com,REJECT
@@ -19893,7 +19865,6 @@ HOST,pushvip.ru,REJECT
 HOST,pushwhy.com,REJECT
 HOST,pushwoosh.com,REJECT
 HOST,pussl3.com,REJECT
-HOST,pussl48.com,REJECT
 HOST,pussy-pics.net,REJECT
 HOST,pussyeatingclub.com,REJECT
 HOST,putrr16.com,REJECT
@@ -20690,7 +20661,6 @@ HOST,splyt.com,REJECT
 HOST,spn-twr-14.com,REJECT
 HOST,spongecell.com,REJECT
 HOST,sponsorcounter.de,REJECT
-HOST,sponsored.com,REJECT
 HOST,sportradarserving.com,REJECT
 HOST,spotscenered.info,REJECT
 HOST,spottednoise.com,REJECT
@@ -21063,7 +21033,6 @@ HOST,terorie.com,REJECT
 HOST,terraclicks.com,REJECT
 HOST,terrapush.com,REJECT
 HOST,terratraf.com,REJECT
-HOST,test1productions.com,REJECT
 HOST,testfilter.com,REJECT
 HOST,testnet.nl,REJECT
 HOST,tetigi.com,REJECT
@@ -21155,7 +21124,6 @@ HOST,tns-sifo.se,REJECT
 HOST,toblog.snssdk.com,REJECT
 HOST,toboads.com,REJECT
 HOST,toc.io,REJECT
-HOST,todayapp.tv,REJECT
 HOST,todayjiaxiang.cn,REJECT
 HOST,tokenads.com,REJECT
 HOST,tollfreeforwarding.com,REJECT
@@ -21821,9 +21789,7 @@ HOST,wegetpaid.net,REJECT
 HOST,weilang.site,REJECT
 HOST,weizjzg.com,REJECT
 HOST,wejibk.com.cn,REJECT
-HOST,wel-wel-fie.com,REJECT
 HOST,wellhello.com,REJECT
-HOST,welllwrite.com,REJECT
 HOST,welt-der-links.de,REJECT
 HOST,weownthetraffic.com,REJECT
 HOST,weq.me,REJECT
@@ -21949,7 +21915,6 @@ HOST,x1ka.cn,REJECT
 HOST,x8ad.com,REJECT
 HOST,xad.com,REJECT
 HOST,xadcentral.com,REJECT
-HOST,xaxoro.com,REJECT
 HOST,xcelsiusadserver.com,REJECT
 HOST,xcggpt.com,REJECT
 HOST,xclaimwords.net,REJECT
