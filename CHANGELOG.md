@@ -1,5 +1,21 @@
 # 更新记录
 
+## 2026-12-16 17:09:54
+
+自动同步上游规则。主要产物规模：
+
+- `AdBlock-AntiHijack.list`：228 条
+- `AdBlock-Full.list`：309547 条
+- `AdBlock-Lite.list`：22461 条
+- `AdBlock-Privacy.list`：39918 条
+- `BlockHttpDNS.list`：62 条
+- `Splash-Killer.list`：472 条
+- `AdBlock-All.conf`：256 条
+- `AdBlock-Feed.conf`：108 条
+- `AdBlock-Script.conf`：36 条
+- `AdBlock-Splash.conf`：112 条
+
+
 ## 2026-12-15 22:56:49
 
 自动同步上游规则。主要产物规模：
