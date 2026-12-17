@@ -1,14 +1,14 @@
 # NAME: AdBlock-Full
 # AUTHOR: QuantumultX-CN
 # REPO: https://github.com/hwind2021/QuantumultX-AdBlock-CN
-# UPDATED: 2026-12-17 09:21:23 (UTC+8)
+# UPDATED: 2026-12-18 07:28:55 (UTC+8)
 # POLICY: REJECT
 # HOST: 16379
-# HOST-SUFFIX: 293137
+# HOST-SUFFIX: 293136
 # HOST-KEYWORD: 288
 # IP-CIDR: 504
 # IP6-CIDR: 4
-# TOTAL: 310312
+# TOTAL: 310311
 # DESC: 完整版：全量合并去重，拦截率最高但占用内存较多，建议高性能设备使用
 
 HOST-SUFFIX,0.avmarket.rs,REJECT
@@ -46354,7 +46354,6 @@ HOST-SUFFIX,click.mkt.grab.com,REJECT
 HOST-SUFFIX,click.mmosite.com,REJECT
 HOST-SUFFIX,click.mmotoplay.com,REJECT
 HOST-SUFFIX,click.moselo.com,REJECT
-HOST-SUFFIX,click.mz.simba.taobao.com,REJECT
 HOST-SUFFIX,click.news.vans.com,REJECT
 HOST-SUFFIX,click.newviralmobistore.com,REJECT
 HOST-SUFFIX,click.nl.npr.org,REJECT

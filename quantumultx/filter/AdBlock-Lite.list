@@ -1,14 +1,14 @@
 # NAME: AdBlock-Lite
 # AUTHOR: QuantumultX-CN
 # REPO: https://github.com/hwind2021/QuantumultX-AdBlock-CN
-# UPDATED: 2026-12-17 09:21:23 (UTC+8)
+# UPDATED: 2026-12-18 07:28:55 (UTC+8)
 # POLICY: REJECT
 # HOST: 8590
-# HOST-SUFFIX: 13589
+# HOST-SUFFIX: 13587
 # HOST-KEYWORD: 56
 # IP-CIDR: 222
 # IP6-CIDR: 4
-# TOTAL: 22461
+# TOTAL: 22459
 # DESC: 日常推荐：开屏专项 + 双源共识广告域名 + HTTPDNS 拦截，体量与效果平衡
 
 HOST-SUFFIX,000dn.com,REJECT
@@ -3405,7 +3405,6 @@ HOST-SUFFIX,click.tianya.cn,REJECT
 HOST-SUFFIX,click.tianyaui.cn,REJECT
 HOST-SUFFIX,click.tianyaui.com,REJECT
 HOST-SUFFIX,click.tv.repubblica.it,REJECT
-HOST-SUFFIX,click.tz.simba.taobao.com,REJECT
 HOST-SUFFIX,click.union.vip.com,REJECT
 HOST-SUFFIX,click.uve.mobile.sina.cn,REJECT
 HOST-SUFFIX,click.uve.weibo.com,REJECT
@@ -8222,7 +8221,6 @@ HOST-SUFFIX,mc.hujiang.com,REJECT
 HOST-SUFFIX,mc.weather.com.cn,REJECT
 HOST-SUFFIX,mcfg.sandai.net,REJECT
 HOST-SUFFIX,mcgi.v.qq.com,REJECT
-HOST-SUFFIX,mclick.simba.taobao.com,REJECT
 HOST-SUFFIX,mcloudglobal.com,REJECT
 HOST-SUFFIX,mcore.vcgame.cn,REJECT
 HOST-SUFFIX,mcprofits.com,REJECT
