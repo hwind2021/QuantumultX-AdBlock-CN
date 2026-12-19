@@ -1,14 +1,14 @@
 # NAME: AdBlock-Lite
 # AUTHOR: QuantumultX-CN
 # REPO: https://github.com/hwind2021/QuantumultX-AdBlock-CN
-# UPDATED: 2026-12-19 07:29:11 (UTC+8)
+# UPDATED: 2026-12-20 06:53:42 (UTC+8)
 # POLICY: REJECT
 # HOST: 8590
-# HOST-SUFFIX: 13587
+# HOST-SUFFIX: 13586
 # HOST-KEYWORD: 56
 # IP-CIDR: 222
 # IP6-CIDR: 4
-# TOTAL: 22459
+# TOTAL: 22458
 # DESC: 日常推荐：开屏专项 + 双源共识广告域名 + HTTPDNS 拦截，体量与效果平衡
 
 HOST-SUFFIX,000dn.com,REJECT
@@ -8403,7 +8403,6 @@ HOST-SUFFIX,mintegral.com,REJECT
 HOST-SUFFIX,mip.yuelvxing.com,REJECT
 HOST-SUFFIX,mipcache.bdstatic.com,REJECT
 HOST-SUFFIX,mipengine.baidu.com,REJECT
-HOST-SUFFIX,mipujia.com,REJECT
 HOST-SUFFIX,mirtesen.ru,REJECT
 HOST-SUFFIX,mishop.pandora.xiaomi.com,REJECT
 HOST-SUFFIX,misosoup.io,REJECT
