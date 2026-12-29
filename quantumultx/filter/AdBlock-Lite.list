@@ -1,14 +1,14 @@
 # NAME: AdBlock-Lite
 # AUTHOR: QuantumultX-CN
 # REPO: https://github.com/hwind2021/QuantumultX-AdBlock-CN
-# UPDATED: 2026-12-28 07:37:56 (UTC+8)
+# UPDATED: 2026-12-29 10:51:38 (UTC+8)
 # POLICY: REJECT
-# HOST: 8587
+# HOST: 8586
 # HOST-SUFFIX: 13583
 # HOST-KEYWORD: 56
 # IP-CIDR: 222
 # IP6-CIDR: 4
-# TOTAL: 22452
+# TOTAL: 22451
 # DESC: 日常推荐：开屏专项 + 双源共识广告域名 + HTTPDNS 拦截，体量与效果平衡
 
 HOST-SUFFIX,000dn.com,REJECT
@@ -6730,7 +6730,6 @@ HOST-SUFFIX,intelligentscissors.com,REJECT
 HOST-SUFFIX,intellimize.co,REJECT
 HOST-SUFFIX,intellitxt.com,REJECT
 HOST-SUFFIX,intely.cn,REJECT
-HOST-SUFFIX,intenthq.com,REJECT
 HOST-SUFFIX,intentiq.com,REJECT
 HOST-SUFFIX,inter1ads.com,REJECT
 HOST-SUFFIX,interact-analytics.com,REJECT
@@ -7375,6 +7374,7 @@ HOST-SUFFIX,leche69.com,REJECT
 HOST-SUFFIX,ledhenone.com,REJECT
 HOST-SUFFIX,ledian.pro,REJECT
 HOST-SUFFIX,lee789.com,REJECT
+HOST-SUFFIX,leeleo.top,REJECT
 HOST-SUFFIX,legenhit.com,REJECT
 HOST-SUFFIX,legolas-media.com,REJECT
 HOST-SUFFIX,legozu.com,REJECT
@@ -17660,7 +17660,6 @@ HOST,intellibanners.com,REJECT
 HOST,intelligencefocus.com,REJECT
 HOST,intelligentscissors.com,REJECT
 HOST,intellimize.co,REJECT
-HOST,intenthq.com,REJECT
 HOST,interact-analytics.com,REJECT
 HOST,interadv.net,REJECT
 HOST,interakt.ru,REJECT
