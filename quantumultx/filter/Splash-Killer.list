@@ -1,12 +1,12 @@
 # NAME: Splash-Killer
 # AUTHOR: QuantumultX-CN
 # REPO: https://github.com/hwind2021/QuantumultX-AdBlock-CN
-# UPDATED: 2026-12-31 08:57:18 (UTC+8)
+# UPDATED: 2027-01-01 09:18:38 (UTC+8)
 # POLICY: REJECT
 # HOST: 55
-# HOST-SUFFIX: 392
+# HOST-SUFFIX: 393
 # HOST-KEYWORD: 29
-# TOTAL: 476
+# TOTAL: 477
 # DESC: 开屏广告专项：覆盖穿山甲/广点通/百青藤/快手/阿里妈妈/AdMob/AppLovin 等主流 SDK
 
 HOST-SUFFIX,24x7adservice.com,REJECT
@@ -179,6 +179,7 @@ HOST-SUFFIX,googletagservices.com,REJECT
 HOST-SUFFIX,googletraveladservices-cn.com,REJECT
 HOST-SUFFIX,googletraveladservices.com,REJECT
 HOST-SUFFIX,gtm.trycanadashrm.com,REJECT
+HOST-SUFFIX,gxchlpsgdtcbd.online,REJECT
 HOST-SUFFIX,h-adashx.ut.alibaba.com,REJECT
 HOST-SUFFIX,h-adashx.ut.amap.com,REJECT
 HOST-SUFFIX,h-adashx.ut.ele.me,REJECT
