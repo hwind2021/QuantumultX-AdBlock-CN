@@ -1,14 +1,14 @@
 # NAME: AdBlock-Lite
 # AUTHOR: QuantumultX-CN
 # REPO: https://github.com/hwind2021/QuantumultX-AdBlock-CN
-# UPDATED: 2027-01-01 09:18:38 (UTC+8)
+# UPDATED: 2027-01-02 09:08:22 (UTC+8)
 # POLICY: REJECT
-# HOST: 8586
-# HOST-SUFFIX: 13583
+# HOST: 8587
+# HOST-SUFFIX: 13579
 # HOST-KEYWORD: 56
 # IP-CIDR: 222
 # IP6-CIDR: 4
-# TOTAL: 22451
+# TOTAL: 22448
 # DESC: 日常推荐：开屏专项 + 双源共识广告域名 + HTTPDNS 拦截，体量与效果平衡
 
 HOST-SUFFIX,000dn.com,REJECT
@@ -1209,11 +1209,9 @@ HOST-SUFFIX,adm.baidu.cn,REJECT
 HOST-SUFFIX,adm.baidu.com,REJECT
 HOST-SUFFIX,adm.beimg.com,REJECT
 HOST-SUFFIX,adm.cloud.cnfol.com,REJECT
-HOST-SUFFIX,adm.easou.com,REJECT
 HOST-SUFFIX,adm.funshion.com,REJECT
 HOST-SUFFIX,adm.leju.com,REJECT
 HOST-SUFFIX,adm.myzaker.com,REJECT
-HOST-SUFFIX,adm.ps.easou.com,REJECT
 HOST-SUFFIX,adm.shinobi.jp,REJECT
 HOST-SUFFIX,adm.sina.com.cn,REJECT
 HOST-SUFFIX,adm.xmfish.com,REJECT
@@ -2259,7 +2257,6 @@ HOST-SUFFIX,asperencium.com,REJECT
 HOST-SUFFIX,assetize.com,REJECT
 HOST-SUFFIX,assets.2343sdxs.com,REJECT
 HOST-SUFFIX,assets.cntdy.mobi,REJECT
-HOST-SUFFIX,assets.ps.easou.com,REJECT
 HOST-SUFFIX,assoc-amazon.ca,REJECT
 HOST-SUFFIX,assoc-amazon.cn,REJECT
 HOST-SUFFIX,assoc-amazon.co.uk,REJECT
@@ -4920,6 +4917,7 @@ HOST-SUFFIX,eap.big5.enorth.com.cn,REJECT
 HOST-SUFFIX,eap.enorth.com.cn,REJECT
 HOST-SUFFIX,early-birds.io,REJECT
 HOST-SUFFIX,earnify.com,REJECT
+HOST-SUFFIX,easou.com,REJECT
 HOST-SUFFIX,easy-ads.com,REJECT
 HOST-SUFFIX,easy-dating.org,REJECT
 HOST-SUFFIX,easy-hit-counter.com,REJECT
@@ -11816,8 +11814,6 @@ HOST-SUFFIX,tjhhr.com,REJECT
 HOST-SUFFIX,tjhuajiantang.com,REJECT
 HOST-SUFFIX,tjj.com,REJECT
 HOST-SUFFIX,tjjs.km.com,REJECT
-HOST-SUFFIX,tjlog.easou.com,REJECT
-HOST-SUFFIX,tjlog.ps.easou.com,REJECT
 HOST-SUFFIX,tk.baidu.cn,REJECT
 HOST-SUFFIX,tk.baidu.com,REJECT
 HOST-SUFFIX,tkmdng.cn,REJECT
@@ -16489,6 +16485,7 @@ HOST,eacla.com,REJECT
 HOST,eanalyzer.de,REJECT
 HOST,early-birds.io,REJECT
 HOST,earnify.com,REJECT
+HOST,easou.com,REJECT
 HOST,easy-ads.com,REJECT
 HOST,easy-dating.org,REJECT
 HOST,easy-hit-counter.com,REJECT
